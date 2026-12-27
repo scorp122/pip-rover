@@ -1,0 +1,93 @@
+# Waveshare ESP32-S3-LCD-2 -- Cartoon Explorer
+CONFIG_IDF_TARGET="esp32s3"
+CONFIG_ESPTOOLPY_FLASHSIZE_16MB=y
+CONFIG_PARTITION_TABLE_CUSTOM=y
+CONFIG_PARTITION_TABLE_CUSTOM_FILENAME="partitions.csv"
+CONFIG_ESP_DEFAULT_CPU_FREQ_MHZ_240=y
+CONFIG_COMPILER_OPTIMIZATION_PERF=y
+CONFIG_FREERTOS_HZ=1000
+
+# GPS uses GPIO43/44 (the default UART0 pins), so the console must live on
+# the native USB-Serial-JTAG port instead.
+CONFIG_ESP_CONSOLE_USB_SERIAL_JTAG=y
+CONFIG_ESP_CONSOLE_SECONDARY_NONE=y
+
+# PSRAM (ESP32-S3R8: 8 MB octal). Internal RAM is the scarce resource: the
+# 150 KB frame buffer must live there (it is drawn into at full speed and sent
+# by DMA). Everything that can goes to PSRAM: camera frames, the text plane,
+# vision buffers, video buffers, Wi-Fi/TCP buffers and any malloc() of 1 KB
+# or more. 32 KB of internal RAM stay reserved for drivers that need it.
+CONFIG_SPIRAM=y
+CONFIG_SPIRAM_MODE_OCT=y
+CONFIG_SPIRAM_SPEED_80M=y
+CONFIG_SPIRAM_USE_MALLOC=y
+CONFIG_SPIRAM_MALLOC_ALWAYSINTERNAL=1024
+CONFIG_SPIRAM_MALLOC_RESERVE_INTERNAL=32768
+CONFIG_SPIRAM_IGNORE_NOTFOUND=y
+# Wi-Fi and TCP/IP buffers go to PSRAM too: internal RAM is needed for DMA
+CONFIG_SPIRAM_TRY_ALLOCATE_WIFI_LWIP=y
+
+# Phone link: the robot is its own access point; no station mode features needed
+CONFIG_ESP_WIFI_SOFTAP_SUPPORT=y
+# keep the Wi-Fi driver out of RAM-resident code and trim its buffers: one or
+# two phones on a local link do not need throughput tuning
+CONFIG_ESP_WIFI_IRAM_OPT=n
+CONFIG_ESP_WIFI_RX_IRAM_OPT=n
+CONFIG_ESP_WIFI_STATIC_RX_BUFFER_NUM=8
+CONFIG_ESP_WIFI_DYNAMIC_RX_BUFFER_NUM=16
+CONFIG_ESP_WIFI_DYNAMIC_TX_BUFFER_NUM=16
+CONFIG_ESP_WIFI_AMPDU_TX_ENABLED=y
+CONFIG_ESP_WIFI_TX_BA_WIN=6
+CONFIG_ESP_WIFI_AMPDU_RX_ENABLED=y
+CONFIG_ESP_WIFI_RX_BA_WIN=6
+CONFIG_ESP_WIFI_ENABLE_WPA3_SAE=n
+CONFIG_ESP_WIFI_ENTERPRISE_SUPPORT=n
+
+# camera: a small internal DMA bounce buffer is enough at 320x320, and only the
+# sensors that fit this board's connector keep their register tables in RAM
+CONFIG_CAMERA_DMA_BUFFER_SIZE_MAX=8192
+CONFIG_OV7670_SUPPORT=n
+CONFIG_OV7725_SUPPORT=n
+CONFIG_NT99141_SUPPORT=n
+CONFIG_OV3660_SUPPORT=n
+CONFIG_OV3640_SUPPORT=n
+CONFIG_GC2145_SUPPORT=n
+CONFIG_GC032A_SUPPORT=n
+CONFIG_GC0308_SUPPORT=n
+CONFIG_BF3005_SUPPORT=n
+CONFIG_BF20A6_SUPPORT=n
+CONFIG_SC101IOT_SUPPORT=n
+CONFIG_SC030IOT_SUPPORT=n
+CONFIG_SC031GS_SUPPORT=n
+CONFIG_HM1055_SUPPORT=n
+CONFIG_HM0360_SUPPORT=n
+CONFIG_MEGA_CCM_SUPPORT=n
+
+# a task that hangs (for example in a blocked I2C transfer) restarts the
+# firmware instead of leaving a robot that no longer thinks; motors are off
+# after any restart
+CONFIG_ESP_TASK_WDT_PANIC=y
+
+# code that does not have to live in RAM goes to flash (frees about 30 KB)
+CONFIG_FREERTOS_PLACE_FUNCTIONS_INTO_FLASH=y
+CONFIG_RINGBUF_PLACE_FUNCTIONS_INTO_FLASH=y
+CONFIG_SPI_MASTER_ISR_IN_IRAM=n
+CONFIG_HEAP_PLACE_FUNCTION_INTO_FLASH=y
+CONFIG_SPI_FLASH_ROM_IMPL=y
+# stacks of the web server and the behaviour task may live in PSRAM
+CONFIG_FREERTOS_TASK_CREATE_ALLOW_EXT_MEM=y
+CONFIG_LWIP_MAX_SOCKETS=16
+CONFIG_HTTPD_MAX_REQ_HDR_LEN=1024
+
+# LVGL
+CONFIG_LV_COLOR_DEPTH_16=y
+CONFIG_LV_DEF_REFR_PERIOD=10
+# LVGL objects come from the system heap instead of a fixed static pool:
+# the 150 KB stage buffer already takes most of the static RAM.
+CONFIG_LV_USE_CLIB_MALLOC=y
+CONFIG_LV_FONT_MONTSERRAT_12=y
+CONFIG_LV_FONT_MONTSERRAT_14=y
+CONFIG_LV_FONT_MONTSERRAT_16=y
+CONFIG_LV_FONT_MONTSERRAT_20=y
+CONFIG_LV_FONT_MONTSERRAT_36=y
+CONFIG_LV_BUILD_EXAMPLES=n

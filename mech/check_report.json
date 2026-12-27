@@ -1,0 +1,959 @@
+{
+ "parameters": {
+  "FIT": 0.25,
+  "WALL": 2.0,
+  "WALL_T": 1.6,
+  "PLA_DENSITY": 0.00124,
+  "INFILL_FACTOR": 0.6,
+  "WHEEL_D": 42.0,
+  "WHEEL_W": 8.0,
+  "TYRE_CS": 3.0,
+  "N20_GB_L": 9.0,
+  "N20_W": 12.0,
+  "N20_H": 10.0,
+  "N20_CAN_L": 15.0,
+  "N20_SHAFT_D": 3.0,
+  "N20_SHAFT_L": 10.0,
+  "N20_FLAT": 2.5,
+  "N20_BOSS_D": 4.0,
+  "MOTOR_REAR_GAP": 4.0,
+  "WHEEL_GAP": 2.0,
+  "GROUND_CLEAR": 4.0,
+  "AXLE_Z": 21.0,
+  "GROOVE_HALF": 1.5,
+  "GROOVE_DEPTH": 1.5,
+  "TYRE_SEAT": 0.4213203435596429,
+  "RIM_R": 19.078679656440357,
+  "CELL_D": 18.5,
+  "CELL_L": 69.0,
+  "CONTACT_SPRING": 4.0,
+  "CONTACT_FLAT": 1.0,
+  "PCA_W": 25.4,
+  "PCA_L": 62.5,
+  "PCA_T": 1.6,
+  "PCA_PARTS_H": 3.0,
+  "PCA_HOLE_W": 19.0,
+  "PCA_HOLE_L": 56.0,
+  "DRV_L": 18.5,
+  "DRV_W": 16.0,
+  "DRV_H": 3.0,
+  "GPS_L": 25.0,
+  "GPS_W": 25.0,
+  "GPS_H": 8.5,
+  "SW_L": 12.0,
+  "SW_W": 6.0,
+  "SW_H": 6.0,
+  "FUSE_L": 16.0,
+  "FUSE_W": 8.0,
+  "FUSE_H": 5.0,
+  "BRD_L": 49.0,
+  "BRD_W": 35.0,
+  "BRD_R": 3.0,
+  "LCD_L": 47.8,
+  "LCD_W": 34.6,
+  "ACT_L": 40.8,
+  "ACT_W": 30.6,
+  "ACT_OFF_U": -1.6,
+  "BRD_T": 5.7,
+  "BRD_STANDOFF": 8.2,
+  "HOLE_PITCH": 29.0,
+  "HOLE_EDGE": 3.0,
+  "HDR_PITCH": 30.48,
+  "HDR_LEN": 35.56,
+  "HDR_PIN": 6.0,
+  "CAM_U": -6.1,
+  "CAM_V": 0.0,
+  "CAM_BODY": 8.5,
+  "CAM_PROUD": 6.5,
+  "CAM_LENS_D": 8.0,
+  "CAM_FOV_HALF": 35.0,
+  "USB_W": 9.0,
+  "USB_H": 3.2,
+  "BTN_PITCH": 18.9,
+  "BOOT_V": -9.45,
+  "POD_TILT": 20.0,
+  "POD_WALL": 2.0,
+  "POD_LIP": 1.2,
+  "POD_END_GAP": 1.8,
+  "POD_SIDE_GAP": 0.3,
+  "POD_DEPTH_IN": 16.0,
+  "POD_R": 6.0,
+  "POD_BACK_CHAMFER": 2.5,
+  "POD_SPLIT": 6.2,
+  "FOOT_V": 2.66,
+  "EAR_D": 19.0,
+  "EAR_T": 2.5,
+  "EYE_HOLE_D": 9.0,
+  "EYE_SINK_D": 13.4,
+  "ANT_STALK_D": 3.0,
+  "ANT_STALK_L": 6.0,
+  "ANT_BALL_D": 6.5,
+  "FLOOR_T": 2.0,
+  "DECK_T": 2.0,
+  "SHELF_T": 1.2,
+  "TILT": 0.3490658503988659,
+  "SN": 0.3420201433256687,
+  "CS": 0.9396926207859084,
+  "FLOOR_Z": 4.0,
+  "MOTOR_Z0": 16.0,
+  "MOTOR_Z1": 26.0,
+  "MOTOR_LEN": 24.0,
+  "FRONT_HW_IN": 26.0,
+  "FRONT_HW": 27.6,
+  "WHEEL_X0": 29.6,
+  "WHEEL_X1": 37.6,
+  "CELL_BAY_L": 74.0,
+  "REAR_HW_IN": 37.0,
+  "REAR_HW": 39.0,
+  "CELL_BAY_W": 19.6,
+  "CELL_Z": 14.85,
+  "SHELF_Z0": 24.400000000000002,
+  "SHELF_Z1": 25.6,
+  "CLAMP_Z0": 26.15,
+  "CLAMP_T": 1.2,
+  "PCA_Z0": 28.2,
+  "PCA_Z1": 32.8,
+  "WALL_TOP": 33.5,
+  "DECK_Z": 35.5,
+  "Y_FRONT": 21.0,
+  "Y_FRONT_IN": 19.4,
+  "Y_PART": -22.5,
+  "Y_CELL0": -24.5,
+  "Y_CELL1": -44.1,
+  "Y_REAR": -46.1,
+  "CELL_Y": -34.3,
+  "PCA_Y": -12.350000000000001,
+  "POD_HX_IN": 26.3,
+  "POD_HZ_IN": 17.8,
+  "POD_HX": 28.3,
+  "POD_HZ": 19.8,
+  "POD_Y0": -1.2,
+  "POD_Y1": 18.0,
+  "FOOT_HX": 21.7,
+  "FOOT_Y0": -1.2,
+  "FOOT_Y1": 15.5,
+  "JOIN_U": 18.7,
+  "JOIN_V": -22.3,
+  "MOUNT_U": 11.0,
+  "MOUNT_Y": 4.0,
+  "TOP_BOSS_R": 3.0,
+  "TOP_BOSS_V": 20.400000000000002,
+  "ANT_Y": 12.5,
+  "POD_OZ": 62.761858842713536,
+  "POD_OY": -1.9814156536804233,
+  "GPS_Y": -31.900000000000002,
+  "DOOR_SCREW_Y": -17.5,
+  "NOSE_SKID_Y": 11.0,
+  "PILOT_M2": 0.85,
+  "PILOT_M3": 1.25,
+  "PCA_PEG_R": 1.1
+ },
+ "bounding_box_mm": {
+  "with_antenna": {
+   "L_y": 69.9,
+   "W_x": 78.0,
+   "H_z": 91.3
+  },
+  "without_antenna": {
+   "L_y": 67.1,
+   "W_x": 78.0,
+   "H_z": 85.2
+  },
+  "min": [
+   -39.0,
+   -46.1,
+   -0.0
+  ],
+  "max": [
+   39.0,
+   23.76,
+   91.28
+  ]
+ },
+ "interferences": [],
+ "closest_pairs": [
+  {
+   "a": "chassis",
+   "b": "deck",
+   "kind": "PP",
+   "gap_mm": 0.0,
+   "overlap_mm3": 0.0
+  },
+  {
+   "a": "chassis",
+   "b": "motor_clamp",
+   "kind": "PP",
+   "gap_mm": 0.0,
+   "overlap_mm3": 0.0
+  },
+  {
+   "a": "chassis",
+   "b": "motor_R",
+   "kind": "PC",
+   "gap_mm": 0.0,
+   "overlap_mm3": 0.0
+  },
+  {
+   "a": "chassis",
+   "b": "motor_L",
+   "kind": "PC",
+   "gap_mm": 0.0,
+   "overlap_mm3": 0.0
+  },
+  {
+   "a": "chassis",
+   "b": "pca9685_pcb",
+   "kind": "PC",
+   "gap_mm": 0.0,
+   "overlap_mm3": 0.0
+  },
+  {
+   "a": "battery_door",
+   "b": "cell_18650",
+   "kind": "PC",
+   "gap_mm": 0.0,
+   "overlap_mm3": 0.0
+  },
+  {
+   "a": "deck",
+   "b": "gps_tray",
+   "kind": "PP",
+   "gap_mm": 0.0,
+   "overlap_mm3": 0.0
+  },
+  {
+   "a": "deck",
+   "b": "head_front",
+   "kind": "PP",
+   "gap_mm": 0.0,
+   "overlap_mm3": 0.0
+  },
+  {
+   "a": "deck",
+   "b": "head_back",
+   "kind": "PP",
+   "gap_mm": 0.0,
+   "overlap_mm3": 0.0
+  },
+  {
+   "a": "head_front",
+   "b": "head_back",
+   "kind": "PP",
+   "gap_mm": 0.0,
+   "overlap_mm3": 0.0
+  },
+  {
+   "a": "head_front",
+   "b": "ear_R",
+   "kind": "PP",
+   "gap_mm": 0.0,
+   "overlap_mm3": 0.0
+  },
+  {
+   "a": "head_front",
+   "b": "ear_L",
+   "kind": "PP",
+   "gap_mm": 0.0,
+   "overlap_mm3": 0.0
+  },
+  {
+   "a": "head_back",
+   "b": "ear_R",
+   "kind": "PP",
+   "gap_mm": 0.0,
+   "overlap_mm3": 0.0
+  },
+  {
+   "a": "head_back",
+   "b": "ear_L",
+   "kind": "PP",
+   "gap_mm": 0.0,
+   "overlap_mm3": 0.0
+  },
+  {
+   "a": "chassis",
+   "b": "nose_skid_screw",
+   "kind": "PC",
+   "gap_mm": 0.02,
+   "overlap_mm3": 0.0
+  },
+  {
+   "a": "head_front",
+   "b": "lcd_module",
+   "kind": "PC",
+   "gap_mm": 0.03,
+   "overlap_mm3": 0.0
+  },
+  {
+   "a": "chassis",
+   "b": "slide_switch",
+   "kind": "PC",
+   "gap_mm": 0.05,
+   "overlap_mm3": 0.0
+  },
+  {
+   "a": "gps_tray",
+   "b": "gps_m10q",
+   "kind": "PC",
+   "gap_mm": 0.05,
+   "overlap_mm3": 0.0
+  },
+  {
+   "a": "head_front",
+   "b": "board_pcb",
+   "kind": "PC",
+   "gap_mm": 0.05,
+   "overlap_mm3": 0.0
+  },
+  {
+   "a": "head_back",
+   "b": "antenna",
+   "kind": "PP",
+   "gap_mm": 0.05,
+   "overlap_mm3": 0.0
+  },
+  {
+   "a": "chassis",
+   "b": "battery_door",
+   "kind": "PP",
+   "gap_mm": 0.1,
+   "overlap_mm3": 0.0
+  },
+  {
+   "a": "motor_clamp",
+   "b": "motor_R",
+   "kind": "PC",
+   "gap_mm": 0.15,
+   "overlap_mm3": 0.0
+  },
+  {
+   "a": "motor_clamp",
+   "b": "motor_L",
+   "kind": "PC",
+   "gap_mm": 0.15,
+   "overlap_mm3": 0.0
+  },
+  {
+   "a": "head_front",
+   "b": "boot_plunger",
+   "kind": "PP",
+   "gap_mm": 0.15,
+   "overlap_mm3": 0.0
+  },
+  {
+   "a": "head_back",
+   "b": "boot_plunger",
+   "kind": "PP",
+   "gap_mm": 0.15,
+   "overlap_mm3": 0.0
+  },
+  {
+   "a": "head_back",
+   "b": "board_standoffs",
+   "kind": "PC",
+   "gap_mm": 0.15,
+   "overlap_mm3": 0.0
+  },
+  {
+   "a": "chassis",
+   "b": "cell_contacts",
+   "kind": "PC",
+   "gap_mm": 0.21,
+   "overlap_mm3": 0.0
+  },
+  {
+   "a": "ear_R",
+   "b": "boot_plunger",
+   "kind": "PP",
+   "gap_mm": 0.25,
+   "overlap_mm3": 0.0
+  },
+  {
+   "a": "boot_plunger",
+   "b": "buttons",
+   "kind": "PC",
+   "gap_mm": 0.25,
+   "overlap_mm3": 0.0
+  },
+  {
+   "a": "chassis",
+   "b": "cell_18650",
+   "kind": "PC",
+   "gap_mm": 0.3,
+   "overlap_mm3": 0.0
+  },
+  {
+   "a": "chassis",
+   "b": "fuse",
+   "kind": "PC",
+   "gap_mm": 0.3,
+   "overlap_mm3": 0.0
+  },
+  {
+   "a": "chassis",
+   "b": "drv8833",
+   "kind": "PC",
+   "gap_mm": 0.4,
+   "overlap_mm3": 0.0
+  },
+  {
+   "a": "head_back",
+   "b": "board_pcb",
+   "kind": "PC",
+   "gap_mm": 0.58,
+   "overlap_mm3": 0.0
+  },
+  {
+   "a": "pca9685_pcb",
+   "b": "drv8833",
+   "kind": "CC",
+   "gap_mm": 0.6,
+   "overlap_mm3": 0.0
+  },
+  {
+   "a": "chassis",
+   "b": "shaft_R",
+   "kind": "PC",
+   "gap_mm": 0.64,
+   "overlap_mm3": 0.0
+  },
+  {
+   "a": "chassis",
+   "b": "shaft_L",
+   "kind": "PC",
+   "gap_mm": 0.64,
+   "overlap_mm3": 0.0
+  },
+  {
+   "a": "deck",
+   "b": "pca9685_parts",
+   "kind": "PC",
+   "gap_mm": 0.7,
+   "overlap_mm3": 0.0
+  },
+  {
+   "a": "head_front",
+   "b": "buttons",
+   "kind": "PC",
+   "gap_mm": 0.7,
+   "overlap_mm3": 0.0
+  },
+  {
+   "a": "boot_plunger",
+   "b": "board_pcb",
+   "kind": "PC",
+   "gap_mm": 0.75,
+   "overlap_mm3": 0.0
+  },
+  {
+   "a": "deck",
+   "b": "gps_m10q",
+   "kind": "PC",
+   "gap_mm": 0.85,
+   "overlap_mm3": 0.0
+  }
+ ],
+ "min_gap_printed_vs_component": {
+  "a": "head_front",
+  "b": "lcd_module",
+  "kind": "PC",
+  "gap_mm": 0.03,
+  "overlap_mm3": 0.0
+ },
+ "min_gap_component_vs_component": {
+  "a": "pca9685_pcb",
+  "b": "drv8833",
+  "kind": "CC",
+  "gap_mm": 0.6,
+  "overlap_mm3": 0.0
+ },
+ "camera": {
+  "lens_world": [
+   -6.1,
+   9.53,
+   58.57
+  ],
+  "axis_world": [
+   0.0,
+   0.94,
+   -0.342
+  ],
+  "rays": 4320,
+  "half_angle_deg": 35.0,
+  "obstructions": {},
+  "nearest_floor_seen_ahead_of_lens_mm": 41.0,
+  "nearest_floor_seen_ahead_of_nose_mm": 29.5,
+  "optical_axis_hits_floor_ahead_of_nose_mm": 149.5
+ },
+ "mass": {
+  "total_g": 181.8,
+  "printed_g": 59.8,
+  "items": [
+   {
+    "name": "chassis",
+    "mass_g": 27.19,
+    "cog": [
+     -0.0,
+     -10.4,
+     15.5
+    ]
+   },
+   {
+    "name": "battery_door",
+    "mass_g": 2.1,
+    "cog": [
+     -0.0,
+     -33.5,
+     4.5
+    ]
+   },
+   {
+    "name": "deck",
+    "mass_g": 6.27,
+    "cog": [
+     -0.3,
+     -14.6,
+     34.4
+    ]
+   },
+   {
+    "name": "motor_clamp",
+    "mass_g": 0.97,
+    "cog": [
+     -0.0,
+     -0.0,
+     26.8
+    ]
+   },
+   {
+    "name": "wheel_R",
+    "mass_g": 5.46,
+    "cog": [
+     33.6,
+     0.0,
+     21.0
+    ]
+   },
+   {
+    "name": "wheel_L",
+    "mass_g": 5.46,
+    "cog": [
+     -33.6,
+     -0.0,
+     21.0
+    ]
+   },
+   {
+    "name": "gps_tray",
+    "mass_g": 0.73,
+    "cog": [
+     0.3,
+     -31.5,
+     36.6
+    ]
+   },
+   {
+    "name": "head_front",
+    "mass_g": 4.36,
+    "cog": [
+     -0.7,
+     -3.3,
+     53.4
+    ]
+   },
+   {
+    "name": "head_back",
+    "mass_g": 6.22,
+    "cog": [
+     -0.4,
+     9.6,
+     55.3
+    ]
+   },
+   {
+    "name": "ear_R",
+    "mass_g": 0.35,
+    "cog": [
+     29.5,
+     6.7,
+     59.7
+    ]
+   },
+   {
+    "name": "ear_L",
+    "mass_g": 0.52,
+    "cog": [
+     -29.5,
+     6.0,
+     59.8
+    ]
+   },
+   {
+    "name": "boot_plunger",
+    "mass_g": 0.04,
+    "cog": [
+     27.9,
+     1.3,
+     51.5
+    ]
+   },
+   {
+    "name": "antenna",
+    "mass_g": 0.15,
+    "cog": [
+     0.0,
+     19.7,
+     85.7
+    ]
+   },
+   {
+    "name": "cell_18650",
+    "mass_g": 47.0,
+    "cog": [
+     1.5,
+     -34.3,
+     14.9
+    ]
+   },
+   {
+    "name": "motor_R",
+    "mass_g": 10.0,
+    "cog": [
+     14.0,
+     0.0,
+     21.0
+    ]
+   },
+   {
+    "name": "motor_L",
+    "mass_g": 10.0,
+    "cog": [
+     -14.0,
+     0.0,
+     21.0
+    ]
+   },
+   {
+    "name": "pca9685_pcb",
+    "mass_g": 9.0,
+    "cog": [
+     0.0,
+     -12.3,
+     29.0
+    ]
+   },
+   {
+    "name": "drv8833",
+    "mass_g": 2.0,
+    "cog": [
+     22.5,
+     -34.3,
+     27.5
+    ]
+   },
+   {
+    "name": "gps_m10q",
+    "mass_g": 8.0,
+    "cog": [
+     0.0,
+     -31.9,
+     40.6
+    ]
+   },
+   {
+    "name": "slide_switch",
+    "mass_g": 1.5,
+    "cog": [
+     -25.5,
+     -41.0,
+     28.8
+    ]
+   },
+   {
+    "name": "fuse",
+    "mass_g": 1.5,
+    "cog": [
+     -21.7,
+     -28.8,
+     28.5
+    ]
+   },
+   {
+    "name": "board_pcb",
+    "mass_g": 25.0,
+    "cog": [
+     0.0,
+     2.6,
+     61.1
+    ]
+   },
+   {
+    "name": "wiring+screws",
+    "mass_g": 8.0,
+    "cog": [
+     0.0,
+     -8.0,
+     28.0
+    ]
+   }
+  ]
+ },
+ "stability": {
+  "cog_mm": [
+   0.18,
+   -14.1,
+   28.43
+  ],
+  "cog_behind_axle_mm": 14.1,
+  "support": {
+   "wheel_contacts_y": 0.0,
+   "half_track_x": 33.6,
+   "rear_skid_y": -36.3,
+   "nose_skid_y": 11.0,
+   "nose_skid_clearance_mm": 2.0
+  },
+  "load_on_rear_skid_pct": 38.8,
+  "tip_back_over_skid_deg": 38.0,
+  "nose_down_until_front_skid_touches_deg": 10.3,
+  "tip_forward_over_nose_skid_deg": 41.4,
+  "tip_sideways_deg": 49.6,
+  "brake_decel_before_nose_dips_g": 0.5
+ },
+ "head_turned_180": {
+  "screw_pattern_and_wire_window": "symmetric, fits",
+  "collisions": [
+   {
+    "head_part": "head_back",
+    "hits": "gps_tray",
+    "overlap_mm3": 62.7
+   },
+   {
+    "head_part": "head_back",
+    "hits": "gps_m10q",
+    "overlap_mm3": 428.1
+   },
+   {
+    "head_part": "board_headers",
+    "hits": "gps_m10q",
+    "overlap_mm3": 43.5
+   }
+  ],
+  "note": "collisions listed here mean those parts must be moved before the head is fitted reversed"
+ },
+ "face_visibility": {
+  "lcd_normal_elevation_deg": 20.0,
+  "picture_bottom_edge_world": [
+   0.0,
+   -8.3,
+   48.8
+  ],
+  "min_eye_elevation_to_see_whole_picture_deg": -6.2
+ },
+ "gaps_of_interest_mm": {
+  "wheel_to_head": 3.35,
+  "wheel_to_hull": 2.0,
+  "wheel_to_ear": null,
+  "tyre_to_hull": 1.5,
+  "gps_to_head": 6.28,
+  "gps_tray_to_head": 4.72,
+  "camera_lens_to_shell": 3.83,
+  "header_pins_to_shell": 1.29,
+  "cell_to_shelf": 0.3,
+  "pca_parts_to_deck": 0.7,
+  "motor_to_gps_centres": 37.4
+ },
+ "ground_clearance": {
+  "hull_mm": 4.0,
+  "lowest_part": "chassis",
+  "door_skid_bottom_mm": 0.0,
+  "tyre_bottom_mm": -0.0
+ },
+ "parts": {
+  "chassis": {
+   "non_manifold_edges": 0,
+   "volume_mm3": 36542.1,
+   "mass_g": 27.19,
+   "print_size_mm": [
+    78.0,
+    67.1,
+    29.5
+   ],
+   "print_orientation": "upright, flat bottom on the bed, no support (shelf is a 20 mm bridge)"
+  },
+  "battery_door": {
+   "non_manifold_edges": 0,
+   "volume_mm3": 2822.2,
+   "mass_g": 2.1,
+   "print_size_mm": [
+    73.5,
+    31.5,
+    5.6
+   ],
+   "print_orientation": "inside face on the bed, skid dome up"
+  },
+  "deck": {
+   "non_manifold_edges": 0,
+   "volume_mm3": 8433.2,
+   "mass_g": 6.27,
+   "print_size_mm": [
+    78.0,
+    67.1,
+    5.0
+   ],
+   "print_orientation": "top face on the bed, lips up"
+  },
+  "motor_clamp": {
+   "non_manifold_edges": 0,
+   "volume_mm3": 1300.4,
+   "mass_g": 0.97,
+   "print_size_mm": [
+    46.0,
+    26.0,
+    1.2
+   ],
+   "print_orientation": "flat"
+  },
+  "wheel_R": {
+   "non_manifold_edges": 0,
+   "volume_mm3": 7343.9,
+   "mass_g": 5.46,
+   "print_size_mm": [
+    38.2,
+    38.2,
+    8.0
+   ],
+   "print_orientation": "flat on a face"
+  },
+  "wheel_L": {
+   "non_manifold_edges": 0,
+   "volume_mm3": 7343.9,
+   "mass_g": 5.46,
+   "print_size_mm": [
+    38.2,
+    38.2,
+    8.0
+   ],
+   "print_orientation": "flat on a face"
+  },
+  "gps_tray": {
+   "non_manifold_edges": 0,
+   "volume_mm3": 982.0,
+   "mass_g": 0.73,
+   "print_size_mm": [
+    28.0,
+    28.0,
+    3.8
+   ],
+   "print_orientation": "base on the bed"
+  },
+  "head_front": {
+   "non_manifold_edges": 0,
+   "volume_mm3": 5857.9,
+   "mass_g": 4.36,
+   "print_size_mm": [
+    56.6,
+    52.8,
+    7.4
+   ],
+   "print_orientation": "face (bezel) on the bed"
+  },
+  "head_back": {
+   "non_manifold_edges": 0,
+   "volume_mm3": 8365.5,
+   "mass_g": 6.22,
+   "print_size_mm": [
+    56.6,
+    50.2,
+    11.8
+   ],
+   "print_orientation": "camera side on the bed"
+  },
+  "ear_R": {
+   "non_manifold_edges": 0,
+   "volume_mm3": 466.9,
+   "mass_g": 0.35,
+   "print_size_mm": [
+    19.0,
+    19.0,
+    3.8
+   ],
+   "print_orientation": "outer face on the bed, pegs up"
+  },
+  "ear_L": {
+   "non_manifold_edges": 0,
+   "volume_mm3": 692.4,
+   "mass_g": 0.52,
+   "print_size_mm": [
+    19.0,
+    19.0,
+    3.8
+   ],
+   "print_orientation": "outer face on the bed, pegs up"
+  },
+  "boot_plunger": {
+   "non_manifold_edges": 0,
+   "volume_mm3": 50.5,
+   "mass_g": 0.04,
+   "print_size_mm": [
+    4.6,
+    4.6,
+    6.1
+   ],
+   "print_orientation": "flange on the bed"
+  },
+  "antenna": {
+   "non_manifold_edges": 0,
+   "volume_mm3": 206.5,
+   "mass_g": 0.15,
+   "print_size_mm": [
+    6.5,
+    6.5,
+    15.9
+   ],
+   "print_orientation": "upright, stalk on the bed (brim) - or replace by a 6 mm bead on a 3 mm rod"
+  }
+ },
+ "pod": {
+  "origin_world": [
+   0.0,
+   -1.98,
+   62.76
+  ],
+  "tilt_deg": 20.0,
+  "outer_size_u_v_w": [
+   56.6,
+   39.6,
+   19.2
+  ],
+  "width_over_ears": 61.6,
+  "mount_screw_centres_world": [
+   [
+    11.0,
+    -7.65,
+    35.5
+   ],
+   [
+    -11.0,
+    -7.65,
+    35.5
+   ]
+  ]
+ },
+ "key_levels_mm": {
+  "axle_z": 21.0,
+  "deck_top_z": 35.5,
+  "shelf_top_z": 25.6,
+  "cell_axis_z": 14.85,
+  "pca_underside_z": 28.2,
+  "hull_length_y": [
+   -46.1,
+   21.0
+  ],
+  "hull_half_width_rear": 39.0,
+  "hull_half_width_front": 27.6,
+  "wheel_x": [
+   29.6,
+   37.6
+  ]
+ }
+}

@@ -1,0 +1,145 @@
+{
+ "chassis": {
+  "non_manifold_edges": 0,
+  "volume_mm3": 36542.1,
+  "mass_g": 27.19,
+  "print_size_mm": [
+   78.0,
+   67.1,
+   29.5
+  ],
+  "print_orientation": "upright, flat bottom on the bed, no support (shelf is a 20 mm bridge)"
+ },
+ "battery_door": {
+  "non_manifold_edges": 0,
+  "volume_mm3": 2822.2,
+  "mass_g": 2.1,
+  "print_size_mm": [
+   73.5,
+   31.5,
+   5.6
+  ],
+  "print_orientation": "inside face on the bed, skid dome up"
+ },
+ "deck": {
+  "non_manifold_edges": 0,
+  "volume_mm3": 8433.2,
+  "mass_g": 6.27,
+  "print_size_mm": [
+   78.0,
+   67.1,
+   5.0
+  ],
+  "print_orientation": "top face on the bed, lips up"
+ },
+ "motor_clamp": {
+  "non_manifold_edges": 0,
+  "volume_mm3": 1300.4,
+  "mass_g": 0.97,
+  "print_size_mm": [
+   46.0,
+   26.0,
+   1.2
+  ],
+  "print_orientation": "flat"
+ },
+ "wheel_R": {
+  "non_manifold_edges": 0,
+  "volume_mm3": 7343.9,
+  "mass_g": 5.46,
+  "print_size_mm": [
+   38.2,
+   38.2,
+   8.0
+  ],
+  "print_orientation": "flat on a face"
+ },
+ "wheel_L": {
+  "non_manifold_edges": 0,
+  "volume_mm3": 7343.9,
+  "mass_g": 5.46,
+  "print_size_mm": [
+   38.2,
+   38.2,
+   8.0
+  ],
+  "print_orientation": "flat on a face"
+ },
+ "gps_tray": {
+  "non_manifold_edges": 0,
+  "volume_mm3": 982.0,
+  "mass_g": 0.73,
+  "print_size_mm": [
+   28.0,
+   28.0,
+   3.8
+  ],
+  "print_orientation": "base on the bed"
+ },
+ "head_front": {
+  "non_manifold_edges": 0,
+  "volume_mm3": 5857.9,
+  "mass_g": 4.36,
+  "print_size_mm": [
+   56.6,
+   52.8,
+   7.4
+  ],
+  "print_orientation": "face (bezel) on the bed"
+ },
+ "head_back": {
+  "non_manifold_edges": 0,
+  "volume_mm3": 8365.5,
+  "mass_g": 6.22,
+  "print_size_mm": [
+   56.6,
+   50.2,
+   11.8
+  ],
+  "print_orientation": "camera side on the bed"
+ },
+ "ear_R": {
+  "non_manifold_edges": 0,
+  "volume_mm3": 466.9,
+  "mass_g": 0.35,
+  "print_size_mm": [
+   19.0,
+   19.0,
+   3.8
+  ],
+  "print_orientation": "outer face on the bed, pegs up"
+ },
+ "ear_L": {
+  "non_manifold_edges": 0,
+  "volume_mm3": 692.4,
+  "mass_g": 0.52,
+  "print_size_mm": [
+   19.0,
+   19.0,
+   3.8
+  ],
+  "print_orientation": "outer face on the bed, pegs up"
+ },
+ "boot_plunger": {
+  "non_manifold_edges": 0,
+  "volume_mm3": 50.5,
+  "mass_g": 0.04,
+  "print_size_mm": [
+   4.6,
+   4.6,
+   6.1
+  ],
+  "print_orientation": "flange on the bed"
+ },
+ "antenna": {
+  "non_manifold_edges": 0,
+  "volume_mm3": 206.5,
+  "mass_g": 0.15,
+  "print_size_mm": [
+   6.5,
+   6.5,
+   15.9
+  ],
+  "print_orientation": "upright, stalk on the bed (brim) - or replace by a 6 mm bead on a 3 mm rod"
+ }
+}

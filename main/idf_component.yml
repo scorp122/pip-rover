@@ -1,0 +1,9 @@
+## Built and checked against LVGL 9.6.0 with esp_lvgl_port 2.9.3.
+## (On ESP-IDF 5.5.1 the component manager resolves LVGL to the newest 9.x
+## that esp_lvgl_port allows, whatever is pinned here, so the code targets
+## that version on purpose.)
+dependencies:
+  idf: ">=5.3"
+  lvgl/lvgl: "9.6.1"
+  espressif/esp_lvgl_port: "2.9.3"
+  espressif/esp32-camera: "2.2.0"
